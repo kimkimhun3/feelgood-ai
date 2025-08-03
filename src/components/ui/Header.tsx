@@ -13,7 +13,7 @@ export const Header: React.FC<HeaderProps> = ({ moodStreak }) => {
           <div className="w-8 h-8 bg-gradient-to-r from-green-400 to-emerald-500 rounded-full flex items-center justify-center">
             <Heart className="w-5 h-5 text-white" />
           </div>
-          <h1 className="text-xl font-bold text-gray-800">FeelGood Food AI</h1>
+          <h1 className="text-xl font-bold text-gray-800">FeelGood AI</h1>
         </div>
         <div className="flex items-center space-x-2">
           <div className="flex items-center space-x-1 bg-green-100 px-2 py-1 rounded-full">
