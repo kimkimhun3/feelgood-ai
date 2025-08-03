@@ -44,3 +44,43 @@ You don’t have to ever use `eject`. The curated feature set is suitable for sm
 You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
 To learn React, check out the [React documentation](https://reactjs.org/).
+
+
+## 📱 User Flow: FeelGood Food AI
+
+```text
+┌────────────────────────────┐
+│ 1. User opens the app      │
+└────────────┬───────────────┘
+             ↓
+┌────────────────────────────┐
+│ 2. User inputs how they    │
+│    feel (text or voice)    │
+└────────────┬───────────────┘
+             ↓
+┌────────────────────────────┐
+│ 3. AI analyzes the input,  │
+│    maps mood → nutrients   │
+└────────────┬───────────────┘
+             ↓
+┌────────────────────────────┐
+│ 4. Suggests foods/dishes   │
+│    (with benefits explained)│
+└────────────┬───────────────┘
+             ↓
+┌────────────────────────────┐
+│ 5. User chooses:           │
+│    🍳 Cook | 🏪 Buy | 🍽️ Eat out│
+└────────────┬───────────────┘
+             ↓
+┌────────────────────────────┐
+│ 6. AI shows relevant data: │
+│   - Recipe                 │
+│   - Ingredient shops       │
+│   - Restaurants nearby     │
+└────────────┬───────────────┘
+             ↓
+┌────────────────────────────┐
+│ 7. User logs how they feel │
+│    after eating (optional) │
+└────────────────────────────┘
